@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    {
+      "source": "/:code",
+      "destination": "https://mqq3xyhgt5.us-west-2.awsapprunner.com/api/v1/short-links/r/:code"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://tenxrep.com",
+      "permanent": false
+    }
+  ]
+}
